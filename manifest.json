@@ -1,11 +1,171 @@
 {
   "version": 1,
   "categories": [
-    { "id": "speech", "title": "Speech" },
-    { "id": "speech-in-noise", "title": "Speech in noise" },
-    { "id": "noise", "title": "Noise" },
-    { "id": "music", "title": "Music" },
-    { "id": "test-signals", "title": "Test signals" }
+    {
+      "id": "speech",
+      "title": "Speech"
+    },
+    {
+      "id": "speech-in-noise",
+      "title": "Speech in noise"
+    },
+    {
+      "id": "noise",
+      "title": "Noise"
+    },
+    {
+      "id": "music",
+      "title": "Music"
+    },
+    {
+      "id": "test-signals",
+      "title": "Test signals"
+    }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "track-1",
+      "category": "music",
+      "title": "Track 1",
+      "file": "music/track-1.flac",
+      "duration_s": 228.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-2",
+      "category": "music",
+      "title": "Track 2",
+      "file": "music/track-2.flac",
+      "duration_s": 297.2,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-3",
+      "category": "music",
+      "title": "Track 3",
+      "file": "music/track-3.flac",
+      "duration_s": 409.6,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-4",
+      "category": "music",
+      "title": "Track 4",
+      "file": "music/track-4.flac",
+      "duration_s": 233.2,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-5",
+      "category": "music",
+      "title": "Track 5",
+      "file": "music/track-5.flac",
+      "duration_s": 322.1,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-6",
+      "category": "music",
+      "title": "Track 6",
+      "file": "music/track-6.flac",
+      "duration_s": 461.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-7",
+      "category": "music",
+      "title": "Track 7",
+      "file": "music/track-7.flac",
+      "duration_s": 117.6,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-8",
+      "category": "music",
+      "title": "Track 8",
+      "file": "music/track-8.flac",
+      "duration_s": 198.2,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-9",
+      "category": "music",
+      "title": "Track 9",
+      "file": "music/track-9.flac",
+      "duration_s": 194.8,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-10",
+      "category": "music",
+      "title": "Track 10",
+      "file": "music/track-10.flac",
+      "duration_s": 287.5,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-11",
+      "category": "music",
+      "title": "Track 11",
+      "file": "music/track-11.flac",
+      "duration_s": 202.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    },
+    {
+      "id": "track-12",
+      "category": "music",
+      "title": "Track 12",
+      "file": "music/track-12.flac",
+      "duration_s": 116.8,
+      "sample_rate": 48000,
+      "channels": 2,
+      "licence": "to be confirmed",
+      "source": "audio CD",
+      "nominal_level_db_spl": null
+    }
+  ]
 }
