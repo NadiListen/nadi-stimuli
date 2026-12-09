@@ -33,7 +33,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "f7df1cdff168a3b2e6159af4bfe68688a1bb739052e3147cdbfc49046a2afd19"
     },
     {
       "id": "track-2",
@@ -45,7 +46,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "757f56acd3a871bea9a0b280616d57eeb59b0ee1cbc404f9a3dc10092cc87fe5"
     },
     {
       "id": "track-3",
@@ -57,7 +59,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "57a7112acadec9a7257490928163e40c6a0183e064fdf306a748bcca72b8c1b6"
     },
     {
       "id": "track-4",
@@ -69,7 +72,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "8f276450c9974dbe907481d01bcddf995063da9c86c5d94b9f72eeeaff875195"
     },
     {
       "id": "track-5",
@@ -81,7 +85,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "a2929afe5cd3d9c4b704a1870428ed4e270871c688e7edbe0eaf72ea26010a04"
     },
     {
       "id": "track-6",
@@ -93,7 +98,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "d3832ee67e9b4ed1ccf04fc517143cc8e9593f79008f905e9c4e7fdfd4d7ca13"
     },
     {
       "id": "track-7",
@@ -105,7 +111,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "373eae8bfc6dc11a66aac81e43885092cdf7f2e5d71c3b563d0a6df8733e4467"
     },
     {
       "id": "track-8",
@@ -117,7 +124,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "b7a94c49c3fb51f515d5c17b99a9cf54a2b103ec48fcbf13bfc336ec867b8dce"
     },
     {
       "id": "track-9",
@@ -129,7 +137,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "d03f23bcb83e200adb907eac9b672375ec937577a2a862cd0d6d609d043d94c3"
     },
     {
       "id": "track-10",
@@ -141,7 +150,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "3908c157e8a1f44d360dd380f4bb46dd431f49fd523a59ae481a442d78b7a95c"
     },
     {
       "id": "track-11",
@@ -153,7 +163,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "c9fb9a000a8795a351e1f5d47fc488924067e6021d36dfe887fffbb009c8d3fb"
     },
     {
       "id": "track-12",
@@ -165,7 +176,8 @@
       "channels": 2,
       "licence": "to be confirmed",
       "source": "audio CD",
-      "nominal_level_db_spl": null
+      "nominal_level_db_spl": null,
+      "sha256": "ecd8b4acfde27067a6fc395d201145bb6f92bef6ae62e49e838e5784d2e5b9cd"
     }
   ]
 }

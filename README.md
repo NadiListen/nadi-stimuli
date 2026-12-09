@@ -22,3 +22,6 @@ The apps read the files directly from this repository; no sign-in is needed.
 4. **Size:** under 50 MB per file.
 5. **List it** in `manifest.json` with its title, source and licence.
    The apps only show files that are listed there.
+6. **Run** `python tools/update_hashes.py` before you commit. It records each file's
+   fingerprint (sha256), which the apps use to check that a download arrived intact
+   and that a saved copy is still current.
