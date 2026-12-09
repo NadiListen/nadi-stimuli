@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "categories": [
+    { "id": "speech", "title": "Speech" },
+    { "id": "speech-in-noise", "title": "Speech in noise" },
+    { "id": "noise", "title": "Noise" },
+    { "id": "music", "title": "Music" },
+    { "id": "test-signals", "title": "Test signals" }
+  ],
+  "items": []
+}
