@@ -18,6 +18,10 @@
       "title": "Music"
     },
     {
+      "id": "car-talk",
+      "title": "Car talk"
+    },
+    {
       "id": "test-signals",
       "title": "Test signals"
     }

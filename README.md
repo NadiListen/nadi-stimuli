@@ -11,6 +11,7 @@ The apps read the files directly from this repository; no sign-in is needed.
 | `speech-in-noise/` | Speech in noise |
 | `noise/` | Noise |
 | `music/` | Music |
+| `car-talk/` | Car talk |
 | `test-signals/` | Tones and sweeps |
 
 ## Rules for adding a file
