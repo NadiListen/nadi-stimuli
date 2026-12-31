@@ -33,13 +33,13 @@
       "title": "ISTS-V1.0_60s_24bit",
       "file": "speech/ists-v1.0_60s_24bit.wav",
       "duration_s": 60.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: ISTS-V1.0_60s_24bit.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: ISTS-V1.0_60s_24bit.wav)",
       "original_name": "ISTS-V1.0_60s_24bit.wav",
       "nominal_level_db_spl": null,
-      "sha256": "fd54130b84687777b1e6f81a63f11d323ba559d125a9511b41fe66c20982c1fa"
+      "sha256": "139922cb5118905c1c106ca2e752a348571996c34ff866f4f60b0b5147d6cbdf"
     },
     {
       "id": "allspeech_441_ieee-harvard-sentences",
@@ -47,13 +47,13 @@
       "title": "AllSpeech_441_IEEE Harvard Sentences",
       "file": "speech/allspeech_441_ieee-harvard-sentences.wav",
       "duration_s": 34.2,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: AllSpeech_441_IEEE Harvard Sentences.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: AllSpeech_441_IEEE Harvard Sentences.wav)",
       "original_name": "AllSpeech_441_IEEE Harvard Sentences.wav",
       "nominal_level_db_spl": null,
-      "sha256": "209d0342c8cdc05a0921ee27fa8eab8880dd575a3ffda4ccb8ef56e535e41e7f"
+      "sha256": "53b362962a7d7a8dd6919681e103b6c7995d3ee6c3bebc3685ebd8c17d414604"
     },
     {
       "id": "track-1",
@@ -217,13 +217,13 @@
       "title": "QuickSIN_List 1/Sent1",
       "file": "speech-in-noise/quicksin_list-1-sent1.wav",
       "duration_s": 4.1,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: QuickSIN_List 1/Sent1.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: QuickSIN_List 1/Sent1.wav)",
       "original_name": "QuickSIN_List 1/Sent1.wav",
       "nominal_level_db_spl": null,
-      "sha256": "abacbc351dbdcc999f9200f93bc812351c853db9a6ae6c3cbc5f0d3b56480cd3"
+      "sha256": "f131fd93ea707a7b1733eeab5710d82688bddbcbdaa90fe21905ff96d1044dec"
     },
     {
       "id": "quicksin_list-1-sent2",
@@ -231,13 +231,13 @@
       "title": "QuickSIN_List 1/Sent2",
       "file": "speech-in-noise/quicksin_list-1-sent2.wav",
       "duration_s": 4.1,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: QuickSIN_List 1/Sent2.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: QuickSIN_List 1/Sent2.wav)",
       "original_name": "QuickSIN_List 1/Sent2.wav",
       "nominal_level_db_spl": null,
-      "sha256": "62766e4cfbc1af55bfaf9abbe384697d3280aca24fb8b9f21fd769e83df3a922"
+      "sha256": "9fd64c49d974632bf99a052fbb4a421aa13177613e2db01b8c29b9d51fbb3302"
     },
     {
       "id": "quicksin_list-1-sent3",
@@ -245,13 +245,13 @@
       "title": "QuickSIN_List 1/Sent3",
       "file": "speech-in-noise/quicksin_list-1-sent3.wav",
       "duration_s": 4.1,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: QuickSIN_List 1/Sent3.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: QuickSIN_List 1/Sent3.wav)",
       "original_name": "QuickSIN_List 1/Sent3.wav",
       "nominal_level_db_spl": null,
-      "sha256": "ba7fb1e9af1d3ce7073a3e602cf2b472a10f7b3f1a1a20ac288c405e40556b8c"
+      "sha256": "d82f340f1352a27bcdca976a5316f2b8689d8c49b64d3ebd14cbbcda445d623c"
     },
     {
       "id": "quicksin_list-1-sent4",
@@ -259,13 +259,13 @@
       "title": "QuickSIN_List 1/Sent4",
       "file": "speech-in-noise/quicksin_list-1-sent4.wav",
       "duration_s": 4.2,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: QuickSIN_List 1/Sent4.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: QuickSIN_List 1/Sent4.wav)",
       "original_name": "QuickSIN_List 1/Sent4.wav",
       "nominal_level_db_spl": null,
-      "sha256": "be418fc306ec8f573d6eb54485cde1e054ea9666db63a4ebb0b9f275168088a8"
+      "sha256": "4589625b90fc2ec74a8dbaab37ec5f513ceef5debafb973930a64fdc95ccb969"
     },
     {
       "id": "quicksin_list-1-sent5",
@@ -273,13 +273,13 @@
       "title": "QuickSIN_List 1/Sent5",
       "file": "speech-in-noise/quicksin_list-1-sent5.wav",
       "duration_s": 4.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: QuickSIN_List 1/Sent5.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: QuickSIN_List 1/Sent5.wav)",
       "original_name": "QuickSIN_List 1/Sent5.wav",
       "nominal_level_db_spl": null,
-      "sha256": "b6c9b4c69fd2782adc579a51c10b4543b3584372142f4cc2e1d0dfde42a806e8"
+      "sha256": "8431caa24fc9d5ff604072b6216192fb474d494e88918592bdc6ea6ec3b04631"
     },
     {
       "id": "quicksin_list-1-sent6",
@@ -287,13 +287,13 @@
       "title": "QuickSIN_List 1/Sent6",
       "file": "speech-in-noise/quicksin_list-1-sent6.wav",
       "duration_s": 4.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: QuickSIN_List 1/Sent6.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: QuickSIN_List 1/Sent6.wav)",
       "original_name": "QuickSIN_List 1/Sent6.wav",
       "nominal_level_db_spl": null,
-      "sha256": "3adb54a4b3529bb1be8bed3fbcbeb72e78b2bbacacbfe176c5e8f4fe0a91ac33"
+      "sha256": "a684eebdf54961c791ab6fd6167d6a41cb1076249ee3a1db23cdfe5ac9f6103f"
     },
     {
       "id": "babblenoise_4times_nogap_shifted_9",
@@ -301,13 +301,13 @@
       "title": "BabbleNoise_4times_NoGap_shifted_9",
       "file": "noise/babblenoise_4times_nogap_shifted_9.wav",
       "duration_s": 150.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: BabbleNoise_4times_NoGap_shifted_9.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: BabbleNoise_4times_NoGap_shifted_9.wav)",
       "original_name": "BabbleNoise_4times_NoGap_shifted_9.wav",
       "nominal_level_db_spl": null,
-      "sha256": "cea76f7ea7a6f6af2536a9b879cae2f56897750e1c2c19090fb9c5650d4449aa"
+      "sha256": "d6eedb7ea370d205aa3b1ac2cd73017e9fb16dd04b279624e9b7bbf6ba53d8a3"
     },
     {
       "id": "babblenoise_4times_ramped",
@@ -315,13 +315,13 @@
       "title": "BabbleNoise_4times_ramped",
       "file": "noise/babblenoise_4times_ramped.wav",
       "duration_s": 150.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: BabbleNoise_4times_ramped.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: BabbleNoise_4times_ramped.wav)",
       "original_name": "BabbleNoise_4times_ramped.wav",
       "nominal_level_db_spl": null,
-      "sha256": "a80439d7012e0795a5fe66ba2da0fede37d0e0075d4a7ca66815a46eecbb56cc"
+      "sha256": "316e091b3553a4f55979a770d3ff72609503f69b978ae4d606205149f70fefad"
     },
     {
       "id": "pinknoise",
@@ -329,13 +329,13 @@
       "title": "pinknoise",
       "file": "noise/pinknoise.wav",
       "duration_s": 10.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: pinknoise.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: pinknoise.wav)",
       "original_name": "pinknoise.wav",
       "nominal_level_db_spl": null,
-      "sha256": "b827005cd24e8b8293444b9221a6cc9607573b3cc79f20aad2ceb8a3aa12da2f"
+      "sha256": "3abeddf7398ffa17b97fd666a576ced47875a40df6e62b2579c74c2cb97d40c2"
     },
     {
       "id": "whitenoise",
@@ -343,41 +343,41 @@
       "title": "whitenoise",
       "file": "noise/whitenoise.wav",
       "duration_s": 10.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: whitenoise.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: whitenoise.wav)",
       "original_name": "whitenoise.wav",
       "nominal_level_db_spl": null,
-      "sha256": "ef110e6bf3540b991ee122c2e8d52f30987937f57da99f3fe610f0679716d79d"
+      "sha256": "cbe975c8cc2fc18ca468fb090ea29a483e0c0dfd2a0bc7cd83e1e721523846b8"
     },
     {
       "id": "household-air-conditioner",
       "category": "noise",
       "title": "Household-Air-Conditioner",
-      "file": "noise/household-air-conditioner.wav",
+      "file": "noise/household-air-conditioner.mp3",
       "duration_s": 144.6,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Household-Air-Conditioner.mp3, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Household-Air-Conditioner.mp3)",
       "original_name": "Household-Air-Conditioner.mp3",
       "nominal_level_db_spl": null,
-      "sha256": "0f1d676d28b5e386924b62e0ea9d1e8168484b7d3f43fa922850e79f57a6c2fa"
+      "sha256": "eb0ce1d1e4e9be72ef0172947f6dfc6b9607c90020bafe52a552aa1990fea4b9"
     },
     {
       "id": "vacuum",
       "category": "noise",
       "title": "Vacuum",
-      "file": "noise/vacuum.wav",
+      "file": "noise/vacuum.mp3",
       "duration_s": 125.7,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Vacuum.mp3, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Vacuum.mp3)",
       "original_name": "Vacuum.mp3",
       "nominal_level_db_spl": null,
-      "sha256": "4b76ec6bf71727543aaefd356f1290ad81d9d1317661c1235b5a8a51b0938f2d"
+      "sha256": "1077bbc75e8c51da0790bb1d865186b86ec6313f4e9fc3b9da04a4570a247f34"
     },
     {
       "id": "music-files-popmusic_female",
@@ -385,13 +385,13 @@
       "title": "Music Files/Popmusic_Female",
       "file": "music/music-files-popmusic_female.wav",
       "duration_s": 16.0,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Music Files/Popmusic_Female.wav, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Music Files/Popmusic_Female.wav)",
       "original_name": "Music Files/Popmusic_Female.wav",
       "nominal_level_db_spl": null,
-      "sha256": "3de5837d56eed943780ab729bdbbd609ad70229d3e64f0b74533f71a9f15abfc"
+      "sha256": "e9213252b7ab485f9eb34490b9fbe072cdf01e0c5f543b5a7eeaa2e8b433e433"
     },
     {
       "id": "music-files-popmusic_male",
@@ -399,13 +399,13 @@
       "title": "Music Files/Popmusic_Male",
       "file": "music/music-files-popmusic_male.wav",
       "duration_s": 12.3,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Music Files/Popmusic_Male.wav, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Music Files/Popmusic_Male.wav)",
       "original_name": "Music Files/Popmusic_Male.wav",
       "nominal_level_db_spl": null,
-      "sha256": "87583f0923f0deb36e09c991b3ea94d797d7041f49ab95e962ab9cc6a80084a8"
+      "sha256": "4fd28323eb3a67d541928074b11032231dec2fd71ef4795cf0c6081ea6fbcc6d"
     },
     {
       "id": "music-files-pop_song_uwo",
@@ -413,13 +413,13 @@
       "title": "Music Files/Pop_Song_UWO",
       "file": "music/music-files-pop_song_uwo.wav",
       "duration_s": 24.6,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Music Files/Pop_Song_UWO.wav, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Music Files/Pop_Song_UWO.wav)",
       "original_name": "Music Files/Pop_Song_UWO.wav",
       "nominal_level_db_spl": null,
-      "sha256": "dbaf86bb8f2af73b2f7ff856c1a7036d21f601cce2eeebc01663633ff57b7e9c"
+      "sha256": "afa4cbdf32f8ebdc1cf5e1d0da6ea19e9f391dc9ccaa72c329fe19a82f93c07d"
     },
     {
       "id": "music-files-folk_jazz",
@@ -427,13 +427,13 @@
       "title": "Music Files/Folk_Jazz",
       "file": "music/music-files-folk_jazz.wav",
       "duration_s": 13.3,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Music Files/Folk_Jazz.wav, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Music Files/Folk_Jazz.wav)",
       "original_name": "Music Files/Folk_Jazz.wav",
       "nominal_level_db_spl": null,
-      "sha256": "c53f36d69d253971697d396162417b600cfdc03c690715beb97bcf28001439d9"
+      "sha256": "811ac11bab16b005a7ad0258dbdb64269e7aa86d0cc3ba26045a5205a0e7a3e5"
     },
     {
       "id": "music-files-jazz_brush",
@@ -441,13 +441,13 @@
       "title": "Music Files/Jazz_brush",
       "file": "music/music-files-jazz_brush.wav",
       "duration_s": 14.8,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Music Files/Jazz_brush.wav, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Music Files/Jazz_brush.wav)",
       "original_name": "Music Files/Jazz_brush.wav",
       "nominal_level_db_spl": null,
-      "sha256": "9deb3887048b9f9537b402ced1a54a5f9ad101636699549481d009265933c052"
+      "sha256": "0854f590dc24b8239af6119efcc75b14150632c2d3a74f3ec70eccb492508e6e"
     },
     {
       "id": "music-files-classic_string_orchestra",
@@ -455,13 +455,13 @@
       "title": "Music Files/Classic_string_orchestra",
       "file": "music/music-files-classic_string_orchestra.wav",
       "duration_s": 14.7,
-      "sample_rate": 48000,
-      "channels": 1,
+      "sample_rate": 44100,
+      "channels": 2,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Music Files/Classic_string_orchestra.wav, 44.1 kHz, 2 ch; resampled to 48 kHz, mixed to one channel)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Music Files/Classic_string_orchestra.wav)",
       "original_name": "Music Files/Classic_string_orchestra.wav",
       "nominal_level_db_spl": null,
-      "sha256": "a7860f84ce3c0daabe09413e30bc1bbefd4c26c3abeedefe0f17683166c48482"
+      "sha256": "90149ee2f67a05d369a37c0fa33503554f8719974dac1adedd13b33cbaac9acb"
     },
     {
       "id": "calibration_tone_120s_16bit",
@@ -469,13 +469,13 @@
       "title": "Calibration_Tone_120s_16bit",
       "file": "test-signals/calibration_tone_120s_16bit.wav",
       "duration_s": 120.0,
-      "sample_rate": 48000,
+      "sample_rate": 44100,
       "channels": 1,
       "licence": "to be confirmed",
-      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original: Calibration_Tone_120s_16bit.wav, 44.1 kHz, 1 ch; resampled to 48 kHz)",
+      "source": "Arman, SharePoint \"Stage 0 0 Source Audio\", 31 Dec 2026 (original file, unchanged: Calibration_Tone_120s_16bit.wav)",
       "original_name": "Calibration_Tone_120s_16bit.wav",
       "nominal_level_db_spl": null,
-      "sha256": "b090f24089dc9384ea228794a7ec54e092cac2b02c12a292767054ac016073c9"
+      "sha256": "b33dd3ae619c8fda5703e6e81f442d47ee98a5adf484782d2c727b62a8cce098"
     }
   ]
 }
